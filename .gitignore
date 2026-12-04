@@ -292,3 +292,4 @@ wordlists/
 # ...but never let the blanket rules above swallow the docs
 !*.README.md
 !README.md
+/2BSORTED
